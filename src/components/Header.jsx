@@ -32,7 +32,7 @@ const Header = () => (
               <NavLink
                 className="nav-link active"
                 aria-current="page"
-                to="/movies"
+                to="/facilities"
               >
                 Facilities
               </NavLink>
@@ -41,7 +41,7 @@ const Header = () => (
               <NavLink
                 className="nav-link active"
                 aria-current="page"
-                to="/report"
+                to="/faq"
               >
                 FAQ
               </NavLink>
